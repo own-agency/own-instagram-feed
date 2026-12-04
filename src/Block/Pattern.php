@@ -6,6 +6,13 @@
  * scale has its own slugs), so it fits any theme; the 4rem margins are
  * ordinary block settings an editor can change.
  *
+ * The inner group, heading and buttons carry an explicit empty "align".
+ * A theme can change the default alignment (own-framework makes it "wide");
+ * markup without the matching class then fails validation, and core/group's
+ * deprecation that takes over drops tagName, so the group saves empty and
+ * the heading and button disappear. An explicit value keeps the markup valid
+ * whatever the theme's default is.
+ *
  * The button links to the connected account as it is when the pattern is
  * inserted (without a connection: instagram.com); the editor can change it.
  * The feed itself reads the connection at render time.
@@ -56,13 +63,13 @@ final class Pattern {
 		return <<<HTML
 <!-- wp:group {"align":"wide","style":{"spacing":{"margin":{"top":"4rem","bottom":"4rem"},"blockGap":"1.5rem"}},"layout":{"type":"default"}} -->
 <div class="wp-block-group alignwide" style="margin-top:4rem;margin-bottom:4rem">
-<!-- wp:group {"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
+<!-- wp:group {"align":"","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
 <div class="wp-block-group">
-<!-- wp:heading -->
+<!-- wp:heading {"align":""} -->
 <h2 class="wp-block-heading">{$heading}</h2>
 <!-- /wp:heading -->
 
-<!-- wp:buttons -->
+<!-- wp:buttons {"align":""} -->
 <div class="wp-block-buttons"><!-- wp:button -->
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="{$href}" target="_blank" rel="noreferrer noopener">{$button}</a></div>
 <!-- /wp:button --></div>

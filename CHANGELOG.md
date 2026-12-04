@@ -23,6 +23,11 @@ A release turns that section into a version (see CONTRIBUTING.md).
 
 ### Fixed
 
+- Pattern "Instagram-feed met titel": the heading and button no longer
+  disappear after saving on a theme that changes the default block alignment
+  (such as OWN Framework). The pattern now sets the alignment of its inner
+  blocks itself. Pages where they already disappeared need the heading and
+  button added again, or the pattern inserted again.
 - A development copy (a git checkout of the plugin) no longer checks for
   updates, so WordPress can't offer an update there that would replace the
   folder and wipe `.git` and uncommitted work. Live sites, installed from the
