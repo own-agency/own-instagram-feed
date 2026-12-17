@@ -10,6 +10,11 @@ A release turns that section into a version (see CONTRIBUTING.md).
 
 ## [Unreleased]
 
+### Changed
+
+- Relay: `emmauscollege.nl` and `emmauscollege.myownagency.nl` added to
+  `ALLOWED_HOSTS` in `wrangler.toml`, matching the Cloudflare dashboard.
+
 ## [1.2.2] - 2026-12-04
 
 ### Added
