@@ -17,7 +17,7 @@ workers_dev = false
 # Cloudflare-dashboard zonder opnieuw uit te rollen; een deploy zet deze lijst
 # weer terug naar wat hier staat, dus houd ze gelijk.
 [vars]
-ALLOWED_HOSTS = "ldvleiden.nl own-framework.local"
+ALLOWED_HOSTS = "ldvleiden.nl own-framework.local emmauscollege.myownagency.nl emmauscollege.nl"
 
 [observability]
 enabled = true
